@@ -1,0 +1,21 @@
+{
+  "name": "health-llm-diana",
+  "version": "1.0.0",
+  "description": "AI-powered health and longevity advisor using Phi-3 LLM",
+  "scripts": {
+    "start": "python main.py",
+    "setup": "powershell -ExecutionPolicy Bypass -File setup.ps1",
+    "prepare-data": "python fine_tune/prepare_data.py",
+    "fine-tune": "python fine_tune/fine_tune_phi3.py"
+  },
+  "keywords": [
+    "health",
+    "longevity",
+    "ai",
+    "llm",
+    "phi-3",
+    "fastapi"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
